@@ -1,0 +1,218 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar {
+    box-shadow: 0px 5px 15px -10px grey;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 100px;
+    padding: 0px 40px;
+    font-size: 24px;
+    align-items: center;
+    
+}
+
+.nav-section {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-section img {
+    height: 50px;
+}
+
+.form {
+    padding: 100px 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form h1 {
+    margin: 20px auto;
+}
+
+.fm-ave {
+    margin: 20px 0;
+}
+
+.fm-desc {
+    margin: 20px 0;
+    width: 100%;
+}
+
+.fm-desc input {
+    height: 120px!important;
+}
+
+.fm-cb { 
+    display: flex;
+    flex-direction: row;
+    margin: 10px 0;
+    width: 100%;
+    gap: 20px;
+}
+
+.i-cb {
+    width: 10%;
+    margin: 10px 0;
+    text-indent: 5px;
+}
+
+.sub-fm {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin: 20px 0;
+    gap: 20px;
+}
+
+.m-fm {
+    width: 50%;
+}
+
+.btn {
+    display: flex;
+    justify-content: flex-end;
+    float: right;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+label {
+    float: left;
+}
+
+input {
+    box-shadow: 0px 5px 15px -5px grey;
+    border-radius: 5px;
+    border: none;
+}
+
+input[type=text] {
+    width: 100%;
+    height: 40px;
+}
+
+input[type=checkbox] {
+    float: left;
+}
+
+input[type=file] {
+    width: 100%;
+}
+
+input[type=file]::file-selector-button {
+    border-radius: 5px;
+    border: none;
+    padding: 10px; 
+}
+
+button {
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    width: 100px;
+    padding: 10px 0;
+    
+}
+
+.galeri h1{
+    width: 100%;
+    text-align: center;
+    box-shadow: 0px 2px 20px -5px grey;
+    height: 50px;
+    padding: 5px 0px;
+}
+
+.project {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    gap: 50px;
+    margin: 100px 0;
+    padding: 0 50px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    width: 25%;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+    text-align: left;
+}
+
+.card-body h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.card-btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.title {
+    text-align: center;
+    width: 100%;
+    margin: 50px 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.img-dtl {
+    width: 50%;
+    padding: 0 50px;
+}
+
+.img-dtl img {
+    height: 100%;
+    width: 100%;
+}
+
+.desc-dtl {
+    width: 50%;
+    padding: 0 50px;
+    line-height: 50px;
+    font-size: 36px;
+}
+
+.desc-dtl img {
+    height: 48px;
+    width: 48px;
+    margin: 20px 0;
+}
+
+.artcl-dtl {
+    display: flex;
+    width: 100%;
+    margin: 100px 0;
+    padding: 0 50px;
+}
