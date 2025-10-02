@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar"> 
+        <div class="nav-section">
+            <a href="#"><img src="/day-6/picture/dumbways_logo.png"></a> 
+            <a href="#">Home</a>
+            <a href="#">My Project</a>
+        </div>
+        <a href="#">Contact me</a>
+    </div>
+    <form class="form" id="f-action">
+        <h1>ADD MY PROJECT</h1>
+        <div class="fm-ave">
+            <label>Project Name</label>
+            <input type="text" id="project-name" required>
+        </div>
+        <div class="sub-fm">
+            <div class="m-fm">
+                <label>Start Date</label>
+                <input type="text" id="s-date" required>
+            </div>
+            <div class="m-fm">
+                <label>End Date</label>
+                <input type="text" id="e-date" required>
+            </div>
+        </div>
+        <div class="fm-desc">
+            <label>Description</label>
+            <textarea id="desc-form" required></textarea>
+        </div>
+        <div class="fm-ave">
+            <label>Link Image</label>
+            <input type="text" id="link-img" required>
+        </div>
+        <div class="btn">
+        <button type="submit" name="submitbutton">Submit</button>
+        </div>
+    </form>
+    
+    <div class="galeri">
+        <h1>MY PROJECT</h1>
+        <div class="project" id="glr-project"></div>
+    </div>
+    <script src="project.js"></script>
+</body>
+</html>
