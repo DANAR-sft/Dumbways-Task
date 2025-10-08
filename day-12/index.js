@@ -62,8 +62,6 @@ async function handleDetail(req, res) {
     
     let { project_name, s_date, e_date, link_img, desc_project } = req.body;
 
-    console.log(data.project);
-
     const insert = `INSERT INTO add_project(name, start_date, end_date, link_img, desc_project) VALUES ('${project_name}', '${s_date}', '${e_date}', '${link_img}', '${desc_project}')`;
     const resultI = await db.query(insert); 
 
