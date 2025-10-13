@@ -28,12 +28,19 @@
           </ul>
             <a href="/contact">Contact me</a>
             <div class="btn-group" style="margin: 0 50px;">
-                <button type="button" class="btn btn-secondary">Secondary</button>
+                {{#if userSession}}
+                <button type="button" class="btn btn-secondary">{{userSession}}</button>
+                {{/if}}
                 <button type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
                 <span class="visually-hidden">Toggle Dropdown</span>
               </button>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="/logout">Sign out</a></li>
+              <ul class="dropdown-menu" style="min-width: 0;">
+                {{#if beforeLogin}}
+                <li><a class="dropdown-item" href="/login">{{beforeLogin}}</a></li>
+                {{/if}}
+                {{#if afterLogin}}
+                <li><a class="dropdown-item" href="/logout">{{afterLogin}}</a></li>
+                {{/if}}
               </ul>
             </div>
         </div>

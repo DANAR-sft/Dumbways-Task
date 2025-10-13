@@ -16,8 +16,6 @@ const db = new Pool({
   max: 20,
 });
 
-db.connect();
-
 app.set('view engine', 'hbs');
 app.set('views', 'src/views');
 

@@ -1,6 +1,6 @@
 a {
-   text-decoration: none; 
-   color: black;
+   text-decoration: none!important; 
+   color: black!important;
 }
 
 .form-login {
@@ -16,3 +16,10 @@ a {
   margin: 250px auto;
   padding: 50px;
 };
+
+.dropdown-menu.show:hover {
+  background-color: red!important;
+}
+/* .kartu-projek {
+  height: 350px!important;
+} */

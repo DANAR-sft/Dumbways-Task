@@ -1,0 +1,19 @@
+a {
+   text-decoration: none!important; 
+   color: black!important;
+}
+
+.form-login {
+  border: 2px solid black;
+  width: 25%;
+  margin: 250px auto;
+  padding: 50px;
+};
+
+.form-signup {
+  border: 2px solid black;
+  width: 25%;
+  margin: 250px auto;
+  padding: 50px;
+};
+
